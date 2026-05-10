@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Printer | Data Collection</title>
+    <!-- Link to your CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <header>
+        <h1>Campus Printer</h1>
+        <p>Fast & Affordable Printing Services</p>
+    </header>
+
+
+    <form id="orderForm">
+        <div class="form-group">
+            <label>Registration Number</label>
+            <input type="text" id="regNo" placeholder="e.g. 2024/BIT/001" required>
+        </div>
+
+        <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="e.g. 0700000000" required>
+        </div>
+
+        <div class="form-group">
+            <label>Select Service</label>
+            <select id="service" required>
+                <option value="" disabled selected>Choose a service</option>
+                <option value="Printing">Printing</option>
+                <option value="Photocopy">Photocopy</option>
+                <option value="Typing">Typing</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>File to Print (PDF/Doc)</label>
+            <input type="file" id="printFile" accept=".pdf, .doc, .docx, .txt, .rtf, application/pdf, application/msword, application/vnd.openxmlformats-officedocument.wordprocessingml.document" required>
+
+            <!-- <input type="file" id="printFile" accept=".pdf, image/*" required> -->
+        </div>
+
+        <div class="form-group">
+            <label>Payment Screenshot</label>
+            <input type="file" id="payFile" accept="image/*" required>
+            <div class="file-hint">Upload receipt/M-Pesa confirmation</div>
+        </div>
+
+        <button type="submit" id="submitBtn">Submit Order</button>
+    </form>
+
+    <div id="status"></div>
+</div>
+
+<!-- Link to your JS file (Note: type="module" is required for Firebase) -->
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
